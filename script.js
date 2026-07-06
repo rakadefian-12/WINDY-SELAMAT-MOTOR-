@@ -5,7 +5,7 @@
 (function(){
   "use strict";
 
-  const WA_NUMBER = "6282122605065";
+  const WA_NUMBER = "6285724278586";
 
   const rupiah = (n) => {
     if (n === null || n === undefined || isNaN(n)) return "Rp -";
