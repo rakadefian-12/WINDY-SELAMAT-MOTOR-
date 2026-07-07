@@ -869,6 +869,7 @@ const HONDA_DATA = {
   "VARIO 125 CBS ISS": {
     name: "VARIO 125 CBS ISS",
     price: 27025000,
+    image: "asets/vario125.jpg",
     tenors: [11, 17, 23, 29, 35],
     table: [
       {
@@ -988,6 +989,7 @@ const HONDA_DATA = {
   "VARIO 125 STREET": {
     name: "VARIO 125 STRET",
     price: 27450000,
+    image: "asets/vario 125.jpg",
     tenors: [11, 17, 23, 29, 35],
     table: [
       {
